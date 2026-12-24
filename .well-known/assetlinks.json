@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jredsdani.twa",
+        "sha256_cert_fingerprints": ["4E:4A:CB:BA:D4:82:A0:BC:8A:23:7B:85:E4:3D:C4:4C:9C:67:A9:DA:C9:0C:B3:CA:4D:98:46:DF:27:FB:94:1A"]
+      }
+    }]
